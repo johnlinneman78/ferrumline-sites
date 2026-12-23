@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light" />
+  <title>Old Estimate Reactivation for Painting and Remodel Shops | FerrumLine</title>
+  <meta name="description" content="FerrumLine reactivates your old, unsold estimates. We clean the list, send three check-in emails you approve in writing, and hand you the warm replies. $0 upfront. Pay only when a job books." />
+  <link rel="canonical" href="https://www.ferrumline.com/reactivation/" />
+  <meta property="og:title" content="Old Estimate Reactivation | FerrumLine" />
+  <meta property="og:description" content="Turn old, unsold estimates into booked jobs. $0 upfront. We clean your stale quote list, send 3 plain-text check-in emails you approve in writing, and handle the replies." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.ferrumline.com/reactivation/" />
+  <meta property="og:image" content="https://www.ferrumline.com/og.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23232326'/%3E%3Crect x='14' y='10' width='36' height='9' fill='%23FF5F15'/%3E%3Crect x='14' y='10' width='9' height='44' fill='%23FF5F15'/%3E%3Crect x='14' y='28' width='25' height='9' fill='%23FF5F15'/%3E%3Crect x='14' y='45' width='36' height='9' fill='%238A8F98'/%3E%3C/svg%3E" />
+  <style>
+    :root {
+      --graphite: #232326;
+      --paper: #FAF7F1;
+      --hivis: #FF5F15;
+      --steel: #8A8F98;
+      --steel-dark: #5A5E64;
+      --line: #D8D2C6;
+      --display: "Anton", "Archivo", sans-serif;
+      --body: "Archivo", "Helvetica Neue", Arial, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; background: var(--paper); }
+    body {
+      margin: 0; background: var(--paper); color: var(--graphite);
+      font-family: var(--body); font-size: 17px; line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; }
+    :focus-visible { outline: 3px solid var(--hivis); outline-offset: 2px; }
+    .wrap { width: min(1120px, calc(100% - 40px)); margin-inline: auto; }
+    h1, h2 {
+      font-family: var(--display); font-weight: 400; text-transform: uppercase;
+      letter-spacing: 0.01em; line-height: 1.08; margin: 0 0 16px;
+    }
+    h1 { font-size: clamp(34px, 6vw, 58px); }
+    h2 { font-size: clamp(26px, 4vw, 38px); margin-top: 0; }
+    h3 { font-size: 19px; margin: 0 0 8px; }
+    p { margin: 0 0 14px; }
+    section { padding: 52px 0; border-top: 1px solid var(--line); }
+    .eyebrow {
+      font-weight: 800; font-size: 13px; letter-spacing: 0.14em;
+      text-transform: uppercase; color: var(--hivis); margin: 0 0 14px;
+    }
+    header.site {
+      border-bottom: 3px solid var(--graphite); padding: 16px 0;
+    }
+    header.site .wrap { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
+    .brand { font-family: var(--display); font-size: 26px; text-transform: uppercase; text-decoration: none; }
+    .brand span { color: var(--hivis); }
+    .phone { font-weight: 700; text-decoration: none; white-space: nowrap; }
+    .hero { padding: 56px 0 48px; border-top: none; }
+    .hero .sub { font-size: 20px; max-width: 46em; }
+    .card {
+      background: #fff; border: 2px solid var(--graphite);
+      padding: 24px; max-width: 560px;
+    }
+    .card h2 { font-size: 24px; }
+    label { display: block; font-weight: 700; font-size: 14px; margin: 14px 0 6px; }
+    input, select {
+      width: 100%; padding: 12px; font: inherit; font-size: 16px;
+      border: 1px solid var(--steel); background: var(--paper); color: var(--graphite);
+    }
+    .two { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    button {
+      margin-top: 20px; width: 100%; padding: 14px; font: inherit; font-weight: 800;
+      background: var(--hivis); color: #fff; border: none; cursor: pointer;
+      text-transform: uppercase; letter-spacing: 0.04em;
+    }
+    button:hover { background: var(--graphite); }
+    .fine { font-size: 14px; color: var(--steel-dark); margin-top: 14px; }
+    .form-done { display: none; font-weight: 700; }
+    .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .steps div { border-top: 3px solid var(--hivis); padding-top: 12px; }
+    ul.plain { padding-left: 20px; margin: 0 0 14px; }
+    ul.plain li { margin-bottom: 8px; }
+    .price { border-top: 1px solid var(--line); padding: 16px 0; }
+    .price h3 { font-size: 20px; }
+    footer.site {
+      border-top: 3px solid var(--graphite); padding: 36px 0 48px; margin-top: 8px;
+    }
+    footer.site nav a { display: inline-block; margin: 0 18px 10px 0; font-weight: 700; }
+    @media (max-width: 720px) {
+      .steps { grid-template-columns: 1fr; }
+      .two { grid-template-columns: 1fr; }
+      section { padding: 40px 0; }
+    }
+  </style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YEJ8QT9897"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-YEJ8QT9897');
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "FerrumLine",
+  "url": "https://www.ferrumline.com/",
+  "logo": "https://www.ferrumline.com/og.svg",
+  "email": "john@ferrumline.com",
+  "telephone": "+1-503-679-7248",
+  "areaServed": "Portland metropolitan area",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "email": "john@ferrumline.com",
+    "telephone": "+1-503-679-7248",
+    "contactType": "sales",
+    "areaServed": "Portland metropolitan area"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "FerrumLine",
+      "item": "https://www.ferrumline.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Estimate Reactivation",
+      "item": "https://www.ferrumline.com/reactivation/"
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site">
+    <div class="wrap">
+      <a class="brand" href="/">Ferrum<span>Line</span></a>
+      <a class="phone" href="tel:+15036797248">Call or text 503-679-7248</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <p class="eyebrow">For licensed painting, remodeling, flooring, and drywall shops in Vancouver, WA &amp; Portland, OR</p>
+        <h1>Turn old, unsold estimates into booked jobs — $0 upfront.</h1>
+        <p class="sub">We clean your stale quote list, send 3 plain-text check-in emails you approve in writing, and handle the replies to book walkthroughs on your calendar.</p>
+        <p>Every shop has a pile of estimates that never booked. People who asked for a price, got one, and went quiet. Nobody follows them up because the crew is busy doing the work. We do that follow-up for you, in your name, with your written approval on every word before anything sends.</p>
+        <p><a href="#start"><strong>Request a free 50-quote list check</strong></a>, or call or text <a href="tel:+15036797248">503-679-7248</a>.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <p class="eyebrow">How it works</p>
+        <h2>Three steps</h2>
+        <div class="steps">
+          <div>
+            <h3>1. Send us the old quotes</h3>
+            <p>Export 50 or more old unsold quotes, older than 90 days. Never your active clients. We strip the dead, bounced, and duplicate emails, free.</p>
+          </div>
+          <div>
+            <h3>2. Approve every word in writing</h3>
+            <p>Three polite, factual check-in emails, sent from your business email. No fake deadlines, no hype, and no texting anyone without their written consent. Nothing goes out until you have read and approved the exact wording.</p>
+          </div>
+          <div>
+            <h3>3. Take the warm walkthroughs</h3>
+            <p>Replies come to us. We qualify them on what work, where, and when, and hand the ready buyers straight to your crew. Anyone who opts out is off the list for good.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <div class="wrap">
+        <p class="eyebrow">Pricing</p>
+        <h2>Straight talk on price</h2>
+        <p>$0 upfront. $0 software fees. No monthly retainer. You pay only when a job books, and the first job counts from the list we agree on before the first email sends.</p>
+        <div class="price">
+          <h3>Jobs under $1,000: $50</h3>
+          <p>Small work that comes back from an old quote.</p>
+        </div>
+        <div class="price">
+          <h3>Jobs of $1,000 to $3,000: $150</h3>
+          <p>The middle of a painter's book: a few rooms, a small exterior, a cabinet job.</p>
+        </div>
+        <div class="price">
+          <h3>Jobs of $3,000 to $5,000: $250</h3>
+          <p>Bigger residential work on the same flat terms.</p>
+        </div>
+        <div class="price">
+          <h3>Residential remodels over $5,000: 5%, capped at $2,500</h3>
+          <p>Kitchen and bathroom work is priced on a percentage because a flat fee stops making sense at that size. The fee is due 7 days after the signed contract and the customer's initial deposit, once the standard 3-business-day cancellation window has passed. Not at the end of the build.</p>
+        </div>
+        <div class="price">
+          <h3>Multi-unit and commercial work: 1% of invoiced, capped at $15,000</h3>
+          <p>Paid as the work is invoiced, the same terms as our referral agreement.</p>
+        </div>
+        <p><strong>Pilot note:</strong> 50% off your first reactivated job while we are testing this with a small number of shops.</p>
+        <p>If nothing books, you owe nothing, and the cleaned list is yours either way.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <p class="eyebrow">What this does not include</p>
+        <h2>What we will not do</h2>
+        <ul class="plain">
+          <li><strong>No bought or scraped lists.</strong> We only write to homeowners who already requested a quote from your company.</li>
+          <li><strong>No cold texting, no AI voices, no ringless voicemails.</strong> Email only, run to stay inside Washington's CEMA, Oregon's HB 3865, CAN-SPAM, and the TCPA.</li>
+          <li><strong>Zero list sharing.</strong> Your list stays yours. It is never shared with another trade, never used for another shop, and is deleted within 5 business days of your written request.</li>
+          <li><strong>No promised bookings.</strong> This is best-efforts marketing. We report counts only: emails sent, replies, bookings, jobs collected. Nothing more is claimed than those counts.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <p class="eyebrow">Legal notice</p>
+        <h2>What FerrumLine is, and is not</h2>
+        <p>FerrumLine provides administrative marketing, data-hygiene, and appointment-coordination support only. FerrumLine is not a licensed contractor, does not arrange, bid, price, superintend, contract for, or warrant construction work, and never handles homeowner funds. Every construction contract is solely between the licensed contractor and the homeowner.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <p class="eyebrow">About</p>
+        <h2>Why I started FerrumLine</h2>
+        <p>I'm John Linneman.</p>
+        <p>I started in hardwood flooring, doing the groundwork that comes before the finished floor. Later, selling IT to hospitals taught me how much research and timing matter in a business relationship.</p>
+        <p>FerrumLine brings those interests together: understanding how projects progress and making the information easier to use.</p>
+        <p>John Linneman<br />Portland, Oregon</p>
+        <div class="card" id="start">
+          <h2>Request a free 50-quote list check</h2>
+          <p>Send your details and we will tell you how many of your old quotes are usable, and what we think they are worth, before you commit to anything.</p>
+          <form id="reactivation-form" novalidate>
+            <label for="f-name">Your name</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required />
+            <label for="f-company">Company name</label>
+            <input id="f-company" name="company" type="text" autocomplete="organization" required />
+            <div class="two">
+              <div>
+                <label for="f-trade">Trade</label>
+                <select id="f-trade" name="trade" required>
+                  <option value="">Pick one</option>
+                  <option value="painting">Painting</option>
+                  <option value="remodeling">Remodeling</option>
+                  <option value="drywall">Drywall</option>
+                  <option value="flooring">Flooring</option>
+                  <option value="tile">Tile</option>
+                </select>
+              </div>
+              <div>
+                <label for="f-license">WA L&amp;I or OR CCB number</label>
+                <input id="f-license" name="license" type="text" required />
+              </div>
+            </div>
+            <div class="two">
+              <div>
+                <label for="f-count">About how many old quotes?</label>
+                <input id="f-count" name="quote_count" type="text" inputmode="numeric" required />
+              </div>
+              <div>
+                <label for="f-contact">Email or phone</label>
+                <input id="f-contact" name="contact" type="text" autocomplete="email" required />
+              </div>
+            </div>
+            <button type="submit">Request my free list check</button>
+            <p class="fine">No payment information is collected on this page. Nothing bills on its own.</p>
+            <p class="form-done" id="form-done">Got it. We will count your old quotes and reply with the number that are usable. Questions sooner: call or text 503-679-7248.</p>
+            <p class="form-done" id="form-error">That did not go through. Call or text 503-679-7248 and we will set it up by hand.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <nav>
+        <a href="/">Contractor project report</a>
+        <a href="/analysts/">Analyst planning report</a>
+        <a href="/tree-bids/">Tree bid watch</a>
+        <a href="/openings/">Commercial openings report</a>
+        <a href="/reactivation/">Estimate reactivation</a>
+      </nav>
+      <p>FerrumLine. Iron data. Straight talk. We procure the data. You procure the projects.</p>
+      <p><a class="phone" href="tel:+15036797248">Call or text 503-679-7248</a></p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var form = document.getElementById("reactivation-form");
+      if (!form) return;
+      form.addEventListener("submit", function (ev) {
+        ev.preventDefault();
+        var data = {
+          action: "reactivation_request",
+          name: document.getElementById("f-name").value.trim(),
+          company: document.getElementById("f-company").value.trim(),
+          trade: document.getElementById("f-trade").value,
+          license: document.getElementById("f-license").value.trim(),
+          quote_count: document.getElementById("f-count").value.trim(),
+          contact: document.getElementById("f-contact").value.trim(),
+          page: location.pathname,
+          ts: new Date().toISOString()
+        };
+        var done = document.getElementById("form-done");
+        var err = document.getElementById("form-error");
+        done.style.display = "none";
+        err.style.display = "none";
+        if (!data.name || !data.company || !data.trade || !data.license || !data.quote_count || !data.contact) {
+          err.textContent = "Fill in every field, then send again. Or call or text 503-679-7248.";
+          err.style.display = "block";
+          return;
+        }
+        fetch("/api/action", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(data)
+        }).then(function (r) {
+          if (r.ok) { form.reset(); done.style.display = "block"; }
+          else { err.style.display = "block"; }
+        }).catch(function () { err.style.display = "block"; });
+      });
+    })();
+  </script>
+  <script>
+    // FerrumLine counted-action tracking snippet (installed December 17, 2026).
+    (function () {
+      var ENDPOINT = "/api/action";
+      function contextFor(el) {
+        var trade = "", territory = "";
+        var node = el;
+        while (node && node !== document.body) {
+          if (!trade && node.getAttribute && node.getAttribute("data-trade")) trade = node.getAttribute("data-trade");
+          if (!territory && node.getAttribute && node.getAttribute("data-territory")) territory = node.getAttribute("data-territory");
+          node = node.parentElement;
+        }
+        return { trade: trade, territory: territory, page: location.pathname };
+      }
+      function send(action, ctx) {
+        var payload = JSON.stringify({
+          action: action,
+          trade: ctx.trade || "",
+          territory: ctx.territory || "",
+          page: ctx.page || location.pathname,
+          ts: new Date().toISOString()
+        });
+        try {
+          if (navigator.sendBeacon) {
+            navigator.sendBeacon(ENDPOINT, new Blob([payload], { type: "application/json" }));
+          } else {
+            fetch(ENDPOINT, { method: "POST", body: payload, keepalive: true, headers: { "Content-Type": "application/json" } });
+          }
+        } catch (e) { /* counting must never break the page */ }
+      }
+      document.addEventListener("click", function (ev) {
+        var a = ev.target && ev.target.closest ? ev.target.closest("a") : null;
+        if (!a) return;
+        var href = a.getAttribute("href") || "";
+        var marked = a.getAttribute("data-action");
+        var ctx = contextFor(a);
+        if (marked) { send(marked, ctx); return; }
+        if (href.indexOf("tel:") === 0) send("phone_click", ctx);
+        else if (href.indexOf("mailto:") === 0) send("email_click", ctx);
+      }, true);
+      if (location.pathname.indexOf("sample") !== -1) {
+        send("sample_view", contextFor(document.body));
+      }
+      var pricing = document.querySelector("#pricing");
+      if (pricing && "IntersectionObserver" in window) {
+        var seen = false;
+        var obs = new IntersectionObserver(function (entries) {
+          if (!seen && entries[0].isIntersecting) {
+            seen = true;
+            send("pricing_view", contextFor(pricing));
+            obs.disconnect();
+          }
+        }, { threshold: 0.4 });
+        obs.observe(pricing);
+      }
+    })();
+  </script>
+</body>
+</html>
